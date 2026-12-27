@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tufan kumar</title>
+    <head>
+        <style>
+    body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f4f6f8;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    header {
+        background-color: #1e293b;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    header a {
+        color: #38bdf8;
+        text-decoration: none;
+        margin: 0 8px;
+        font-weight: bold;
+    }
+
+    section {
+        background-color: white;
+        padding: 20px;
+        margin-top: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+        color: #1e293b;
+        border-bottom: 2px solid #38bdf8;
+        padding-bottom: 5px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 4px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: #0284c7;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+
+    button:hover {
+        background-color: #0369a1;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 20px;
+        color: #555;
+        font-size: 14px;
+
+    }
+    
+
+</style>
+
+    </head>
+</head>
+<body>
+    <header>
+        <h1>Tufan kumar</h1>
+        <p>B.Tech CSE Student| Aspring software Engineering</p>
+        <nev>
+            <a href="#about">About</a> |
+            <a href="#skills">skills</a> |
+            <a href="projects">projects</a> |
+            <a href="contact">contacts</a>   |
+        </nev>
+    </header>
+    <hr>
+
+    <section id="about">
+       <h2>About Me</h2>
+       <p>I am a B.Tech Computer science and Engineering student (CEMK). I am currently learning data structures & Algorithm in C++ and building web development project for placements.</p>
+    </section>
+
+    <section id="skills">
+        <h2>skills</h2>
+        <ul>
+            <li>C &amp; C++ (DSA)</li>
+            <Li>Python</LI>
+            <li>HTML</li>
+            <li>Git &amp; GitHub</li>
+        </ul>
+    </section>
+    <section id="projects">
+        <h2>projects</h2>
+        <ul>
+            <li>
+                <b>personal portfolio Website (HTML):</b> B .Tech CSE portfolio showcasing skills, projects, and contact details.
+            </li>
+            <li>
+                <b>Number Guessing Game (Python):</b> Interactive game built using loops and random module.
+            </li>
+            <li>
+                <b>HTML starter Projects:</b> practice repository hosted on
+                <a href="https://github.com/Tufankumar12/my-first-projects" target="-blank">Github</a>.
+            </li> 
+        </ul>
+    </section>
+    <hr>
+    <section id="contacts">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="Message" name="message" rows="4" cols="30" placeholder="Write your message..."></textarea> <br><br>
+
+            <button type="submit">send Message</button>
+
+        </form>
+    </section>
+    <hr>
+    <footer>
+
+        <p>&copy; 2026 Tufan kumar. All rights reserved.</p>
+    </footer>
+    <script>
+    document.querySelector("form").addEventListener("submit", function(event) {
+        event.preventDefault(); // Page ko reload hone se rokega
+        alert("Thank you! Your message has been sent.");
+        this.reset(); // Form ko khali (reset) kar dega
+    });
+</script>
+    
+</body>
+</html>
